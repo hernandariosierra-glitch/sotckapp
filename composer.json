@@ -1,0 +1,14 @@
+{
+  "name": "hernan/stockapp",
+  "description": "Aplicación de escritorio para control de stock",
+  "type": "project",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+        "App\\": "app/",
+        "Core\\": "app/core/"
+    }
+}
+}
